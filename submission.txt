@@ -1,0 +1,12 @@
+# Cara menjalankan skrip ETL pipeline
+python3 main.py
+
+# Cara menjalankan unit test pada folder tests
+python3 -m unittest discover tests
+
+# Cara menjalankan test coverage (pastikan sudah install coverage)
+coverage run -m unittest discover tests
+coverage report -m
+
+# Url Google Sheets:
+(Tidak digunakan karena google drive penuh, data disimpan dalam file products.csv)
